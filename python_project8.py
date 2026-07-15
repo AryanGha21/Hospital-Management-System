@@ -1,6 +1,12 @@
-import os
+from python_project import add_doctor
+from python_project2 import add_hospitalized_patient
+from python_project3 import display_patient_records
+from python_project5 import display_rehab_records
+from python_project6 import add_patient_record
+from python_project7 import calculate_outdoor_amount
 
 while True:
+
     print("\n******** HOSPITAL MANAGEMENT SYSTEM ********")
     print("1. Add Doctor Details")
     print("2. Add Hospitalized Patient Details")
@@ -13,26 +19,26 @@ while True:
     choice = int(input("Enter your choice: "))
 
     if choice == 1:
-        os.system("python python_project.py")
+        add_doctor()
 
     elif choice == 2:
-        os.system("python python_project2.py")
+        add_hospitalized_patient()
 
     elif choice == 3:
-        os.system("python python_project3.py")
+        display_patient_records()
 
     elif choice == 4:
-        os.system("python python_project5.py")
+        display_rehab_records()
 
     elif choice == 5:
-        os.system("python python_project6.py")
+        add_patient_record()
 
     elif choice == 6:
-        os.system("python python_project7.py")
+        calculate_outdoor_amount()
 
     elif choice == 7:
         print("Thank You!")
         break
 
     else:
-        print("Invalid Choice! Please try again.")
+        print("Invalid Choice!")
